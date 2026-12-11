@@ -1,5 +1,5 @@
 // EDITAR AQUI: altere nomes, pontos e semanas antes de publicar no GitHub.
-const players=[['Lucas',13,'LU'],['Gabriel',12,'GA'],['Felipe',13,'FE'],['Rosivaldo',13,'RO'],['Dudu',9,'DU'],['Rafaela',7,'RA'],['Du',8,'DO']];
+const players=[['Lucas',14,'LU'],['Gabriel',13,'GA'],['Felipe',13,'FE'],['Rosivaldo',13,'RO'],['Dudu',9,'DU'],['Rafaela',8,'RA'],['Du',8,'DO']];
 const drawPlayers = [...players];
 const weeks={
   1:{date:'18 AGO 2026',teams:[['TIME 1',['Dudu','Gabriel','Du'],12,true],['TIME 2',['Rosivaldo','Lucas','Felipe'],10,false]]},
