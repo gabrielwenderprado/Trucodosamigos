@@ -15,5 +15,5 @@ const weeks={
   12:{date:'02 out 2026',teams:[['TIME 1',['rafaela','gabriel','lucas'],4,false],['TIME 2',['Du','felipe','dudu','rosivaldo'],4,true]]},
   13:{date:'02 out 2026',teams:[['TIME 1',['rafaela','gabriel','lucas','DUDU'],4,false],['TIME 2',['Du','felipe','rosivaldo'],6,true]]},
   14:{date:'02 out 2026',teams:[['TIME 1',['rafaela','gabriel','du','rosivaldo'],6,false],['TIME 2',['DuDu','felipe','lucas'],6,true]]},
-  15:{date:'02 out 2026',teams:[['TIME 1',['felipe','dudu','du','rosivaldo'],3,false],['TIME 2',['gabriel','rafaela','lucas'],4,true]]},
+  15:{date:'02 out 2026',teams:[['TIME 1',['felipe','dudu','du','rosivaldo'],3,false],['TIME 2',['gabriel','rafaela','lucas'],6,true]]},
   };
